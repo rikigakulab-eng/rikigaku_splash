@@ -4,7 +4,11 @@
 
 A real-time **WebGL2 x Python 2.5D multiphysics splash simulator** that automatically estimates 3D-like surface geometry from a single illustration and lets you interact with it using a water gun, water balloons, a bucket, and a towel wipe.
 
-![demo](./demo.mp4)
+
+
+https://github.com/user-attachments/assets/ec584119-b64d-46ca-b883-8661110c945c
+
+
 
 ---
 
