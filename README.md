@@ -1,6 +1,6 @@
 # Rikigaku Splash (力学水撃場)
 
-[日本語版 README はこちら](./README.ja.md)
+[日本語版 README はこちら](./rikigaku_splash/README.ja.md)
 
 A real-time **WebGL2 x Python 2.5D multiphysics splash simulator** that automatically estimates 3D-like surface geometry from a single illustration and lets you interact with it using a water gun, water balloons, a bucket, and a towel wipe.
 
